@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Inkcraft.API/Inkcraft.API.csproj" />
+    <Project Path="src/Inkcraft.Core/Inkcraft.Core.csproj" />
+    <Project Path="src/Inkcraft.Infrastructure/Inkcraft.Infrastructure.csproj" />
+    <Project Path="src/Inkcraft.Shared/Inkcraft.Shared.csproj" />
+  </Folder>
+</Solution>

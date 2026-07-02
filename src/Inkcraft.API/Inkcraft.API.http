@@ -1,0 +1,6 @@
+@Inkcraft.API_HostAddress = http://localhost:5009
+
+GET {{Inkcraft.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
